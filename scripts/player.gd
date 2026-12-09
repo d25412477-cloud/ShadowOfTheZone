@@ -59,8 +59,8 @@ func _build_hud() -> void:
 	joystick_base = ColorRect.new()
 	joystick_base.color = Color(0.7, 0.78, 0.72, 0.16)
 	joystick_base.size = Vector2(116, 116)
-	joystick_base.position = Vector2(35, -151)
-	joystick_base.set_anchors_preset(Control.PRESET_BOTTOM_LEFT)
+	joystick_base.set_anchors_preset(Control.PRESET_TOP_LEFT)
+	joystick_base.position = Vector2(35, get_viewport().get_visible_rect().size.y - 151)
 	joystick_base.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	hud_layer.add_child(joystick_base)
 
